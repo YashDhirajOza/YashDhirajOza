@@ -2,7 +2,12 @@
 
 I am a final-year data science student at Ahmedabad Institute of Technology, India. When something looks like magic, I build a small version to find out where the trick is.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-PyFolio-F97316?style=flat-square)](https://yash-oza-portfolio.vercel.app)
+<p align="center"><a href="https://yash-oza.vercel.app"><img src="flight.gif" alt="Preview of my portfolio: a night flight over India, through a hall of laptops, an ocean, a storm, a palace on a lake and two climbing peaks, until sunrise" width="100%"></a></p>
+
+**[Fly over India at night](https://yash-oza.vercel.app)**: my portfolio is one flight. It covers 35 hackathons and contests since August 2023. Eleven of them ended in an award, a place, a final or a shortlist. In a hurry? The page has a 30-second version.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-One_night_over_India-FF4F93?style=flat-square)](https://yash-oza.vercel.app)
+[![Project pages](https://img.shields.io/badge/Project_pages-PyFolio-F97316?style=flat-square)](https://yash-oza-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash_Oza-0A66C2?style=flat-square)](https://www.linkedin.com/in/yash-oza-69b1a3291/)
 
 ### Trophy shelf
@@ -17,14 +22,22 @@ I am a final-year data science student at Ahmedabad Institute of Technology, Ind
 | **2nd place, ₹15,000** | Indus Hackathon 2025, with *Sarasvani*, software for speech therapy |
 | **4th and 6th place** | NASA Space Apps Challenge, 2024 and 2023 |
 | **College winner, team lead** | Smart India Hackathon 2023 |
+| **Shortlisted** | VidyutAI Hackathon 2025 at IIT Gandhinagar, and Tech Expo 2026 at Parul University |
+
+Also entered in 2026: Hack Innovate with Adani Enterprises, Odoo x Adani University, GCET Hackathon, Google Solution Challenge, Build for India AI, and the virtual round of Odoo Hackathon.
 
 ### Things I organized
 
 | | |
 |---|---|
-| **Sangam 2026** | Three-day technology and culture fest at Ahmedabad Institute of Technology |
-| **Internal Smart India Hackathon 2026** | The college round, run entirely by students |
+| **Sangam 2026, head of the fest** | Three days at Ahmedabad Institute of Technology, 2 to 4 April. Six months of planning, sponsors and 13 technical events, with 1,000+ students from across Gujarat |
+| **Internal Smart India Hackathon, 2025 and 2026** | The college round. 54 teams in 2025, 28 sent forward |
+| **College project judge** | Smart India Hackathon rounds and Sangam |
 | **Coding War** | Coding contest with 50+ participants, on an online judge we built |
+
+### Rooms I went to for listening
+
+GDSC WoW Gujarat and null Vadodara at Parul University, Google Cloud Community Days Udaipur, Google Solution Challenge bootcamp in Chennai, Open Source Weekend, and two Data Science Meetups.
 
 ### Things I took apart
 
@@ -48,6 +61,10 @@ I am a final-year data science student at Ahmedabad Institute of Technology, Ind
 | | |
 |---|---|
 | **[Smart-EMS-](https://github.com/YashDhirajOza/Smart-EMS-)** | UrjaNet, an energy manager for solar, batteries and EV chargers. VidyutAI Hackathon 2025, IIT Gandhinagar |
+
+### Away from the desk
+
+Two basic rock climbing courses: Mount Abu in 2023, then Junagadh.
 
 ### Tools I reach for
 
