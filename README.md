@@ -8,9 +8,10 @@ I am a final-year data science student at Ahmedabad Institute of Technology, Ind
 
 | | |
 |---|---|
-| **Breakthrough Concept Award** | Google Cloud Agentic AI Day 2025, for an idea on managing city data overload |
-| **Finalist** | SAP Code Unnati Innovation Marathon 2025-26, with a supply chain optimizer |
-| **Top 105 teams** | GDG on Campus Solution Challenge 2025 |
+| **Breakthrough Concept Award** | Google Cloud Agentic AI Day 2025, with *Svatantra-Nagari*, an AI digital twin for cities. 700+ teams on site |
+| **Finalist** | Google Lakecity Hackathon 2026, GDG Cloud Udaipur |
+| **Finalist, team lead** | SAP Code Unnati Innovation Marathon 2025-26, with a supply chain optimizer |
+| **Top 105 teams** | GDG on Campus Solution Challenge 2025, with *Hungry*, an app that shares surplus food |
 | **2nd place** | Indus Hackathon 2025, with *Sarasvani*, software for speech therapy |
 | **4th and 6th place** | NASA Space Apps Challenge, 2024 and 2023 |
 | **College winner, team lead** | Smart India Hackathon 2023 |
