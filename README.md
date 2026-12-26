@@ -2,6 +2,7 @@
 
 I am a final-year data science student at Ahmedabad Institute of Technology, India. When something looks like magic, I build a small version to find out where the trick is.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-PyFolio-F97316?style=flat-square)](https://yash-oza-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash_Oza-0A66C2?style=flat-square)](https://www.linkedin.com/in/yash-oza-69b1a3291/)
 
 ### Trophy shelf
