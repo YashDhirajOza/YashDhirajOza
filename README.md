@@ -15,6 +15,8 @@ I am **Yash Oza**, a final-year data science student at Ahmedabad Institute of T
 <a href="https://www.linkedin.com/in/yash-oza-69b1a3291/"><img src="link-linkedin.svg" alt="LinkedIn" height="52"></a>
 </p>
 
+> **Reading my repository list?** GitHub sorts it by last push, and in December 2026 I went through every repository and rewrote its README, so that order tells you nothing about what is new. The tables below carry the year each project started. Start there.
+
 <img src="strip.svg" alt="" width="100%">
 
 ### Trophy shelf
@@ -52,37 +54,37 @@ GDSC WoW Gujarat and null Vadodara at Parul University, Google Cloud Community D
 
 ### Things I took apart
 
-| I rebuilt | What it is |
-|---|---|
-| **[NeonFlash](https://github.com/YashDhirajOza/NeonFlash)** | Redis, rebuilt in 291 lines of Go |
-| **[Custom_Coding_Language](https://github.com/YashDhirajOza/Custom_Coding_Language)** | A programming language you can learn in one minute |
-| **[GONC](https://github.com/YashDhirajOza/GONC)** | NetCDF science files, read byte by byte without C |
+| I rebuilt | What it is | Started |
+|---|---|---|
+| **[NeonFlash](https://github.com/YashDhirajOza/NeonFlash)** | Redis, rebuilt in 291 lines of Go | April 2025 |
+| **[Custom_Coding_Language](https://github.com/YashDhirajOza/Custom_Coding_Language)** | A programming language you can learn in one minute | June 2025 |
+| **[GONC](https://github.com/YashDhirajOza/GONC)** | NetCDF science files, read byte by byte without C | December 2025 |
 
 ### Things I am building
 
-| Project | What it does |
-|---|---|
-| **[FIND-THE-AI-](https://github.com/YashDhirajOza/FIND-THE-AI-)** | Spots AI-written text, and admits when it is not sure |
-| **[Agentic-AI-Code-Review-System](https://github.com/YashDhirajOza/Agentic-AI-Code-Review-System)** | Three reviewers for your Python code: a parser, a rulebook and an LLM |
-| **[Agentic-AI-Test-Generation-System](https://github.com/YashDhirajOza/Agentic-AI-Test-Generation-System)** | Agents that draft your unit tests |
-| **[Which LLM fits your PC?](https://github.com/YashDhirajOza/DETECT-WHAT-IS-BES-LLM-TO-RUN-ON-YOUR-PC)** | Measures your hardware before you download 40 GB |
-| **[GYANSETU](https://github.com/YashDhirajOza/GYANSETU)** | A maths and science tutor in four Indian languages that knows which step you missed |
-| **[aegis-swarm](https://github.com/YashDhirajOza/aegis-swarm)** | 35 drones share out incoming missiles in 3D, in your browser |
-| **[fly-brain](https://github.com/YashDhirajOza/fly-brain)** | 27 neurons from a real fly connectome steer a simulated fly |
+| Project | What it does | Started |
+|---|---|---|
+| **[aegis-swarm](https://github.com/YashDhirajOza/aegis-swarm)** | 35 drones share out incoming missiles in 3D, in your browser | December 2026 |
+| **[fly-brain](https://github.com/YashDhirajOza/fly-brain)** | 27 neurons from a real fly connectome steer a simulated fly | December 2026 |
+| **[FIND-THE-AI-](https://github.com/YashDhirajOza/FIND-THE-AI-)** | Spots AI-written text, and admits when it is not sure | August 2026 |
+| **[Which LLM fits your PC?](https://github.com/YashDhirajOza/DETECT-WHAT-IS-BES-LLM-TO-RUN-ON-YOUR-PC)** | Measures your hardware before you download 40 GB | August 2026 |
+| **[GYANSETU](https://github.com/YashDhirajOza/GYANSETU)** | A maths and science tutor in four Indian languages that knows which step you missed | July 2026 |
+| **[Agentic-AI-Test-Generation-System](https://github.com/YashDhirajOza/Agentic-AI-Test-Generation-System)** | Agents that draft your unit tests | July 2025 |
+| **[Agentic-AI-Code-Review-System](https://github.com/YashDhirajOza/Agentic-AI-Code-Review-System)** | Three reviewers for your Python code: a parser, a rulebook and an LLM | July 2025 |
 
 ### Things you can open right now
 
-| Open it | What you see |
-|---|---|
-| **[A galaxy of 200,000 stars](https://3d-space-ten.vercel.app)** | Shape it with sliders, then fly to the solar system. Three.js ([code](https://github.com/YashDhirajOza/3d-space)) |
-| **[The solar system](https://yashdhirajoza.github.io/solar-pt2/)** | Click a planet to read about it ([code](https://github.com/YashDhirajOza/solar-pt2)) |
-| **[WeShv](https://yashdhirajoza.github.io/newmap/)** | A map of Ahmedabad that moves spare food to shelters ([code](https://github.com/YashDhirajOza/newmap)) |
+| Open it | What you see | Started |
+|---|---|---|
+| **[A galaxy of 200,000 stars](https://3d-space-ten.vercel.app)** | Shape it with sliders, then fly to the solar system. Three.js ([code](https://github.com/YashDhirajOza/3d-space)) | September 2024 |
+| **[The solar system](https://yashdhirajoza.github.io/solar-pt2/)** | Click a planet to read about it ([code](https://github.com/YashDhirajOza/solar-pt2)) | September 2024 |
+| **[WeShv](https://yashdhirajoza.github.io/newmap/)** | A map of Ahmedabad that moves spare food to shelters ([code](https://github.com/YashDhirajOza/newmap)) | September 2024 |
 
 ### Built with friends
 
-| Project | What it does |
-|---|---|
-| **[Smart-EMS-](https://github.com/YashDhirajOza/Smart-EMS-)** | UrjaNet, an energy manager for solar, batteries and EV chargers. VidyutAI Hackathon 2025, IIT Gandhinagar |
+| Project | What it does | Started |
+|---|---|---|
+| **[Smart-EMS-](https://github.com/YashDhirajOza/Smart-EMS-)** | UrjaNet, an energy manager for solar, batteries and EV chargers. VidyutAI Hackathon 2025, IIT Gandhinagar | October 2025 |
 
 <img src="strip.svg" alt="" width="100%">
 
