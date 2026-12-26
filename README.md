@@ -66,6 +66,7 @@ GDSC WoW Gujarat and null Vadodara at Parul University, Google Cloud Community D
 | **[Agentic-AI-Code-Review-System](https://github.com/YashDhirajOza/Agentic-AI-Code-Review-System)** | Three reviewers for your Python code: a parser, a rulebook and an LLM |
 | **[Agentic-AI-Test-Generation-System](https://github.com/YashDhirajOza/Agentic-AI-Test-Generation-System)** | Agents that draft your unit tests |
 | **[Which LLM fits your PC?](https://github.com/YashDhirajOza/DETECT-WHAT-IS-BES-LLM-TO-RUN-ON-YOUR-PC)** | Measures your hardware before you download 40 GB |
+| **[GYANSETU](https://github.com/YashDhirajOza/GYANSETU)** | A maths and science tutor in four Indian languages that knows which step you missed |
 
 ### Things you can open right now
 
@@ -80,6 +81,24 @@ GDSC WoW Gujarat and null Vadodara at Parul University, Google Cloud Community D
 | Project | What it does |
 |---|---|
 | **[Smart-EMS-](https://github.com/YashDhirajOza/Smart-EMS-)** | UrjaNet, an energy manager for solar, batteries and EV chargers. VidyutAI Hackathon 2025, IIT Gandhinagar |
+
+<img src="strip.svg" alt="" width="100%">
+
+### Paper I collected
+
+| Certificate | From |
+|---|---|
+| **[Generative AI with Large Language Models](https://coursera.org/verify/5DX4HTVXN8WW)** | DeepLearning.AI and AWS |
+| **[TensorFlow for AI, ML and Deep Learning](https://coursera.org/verify/IMY3OLG3JNRH)** | DeepLearning.AI |
+| **[Deep Learning and Neural Networks with Keras](https://coursera.org/verify/ZSBLQM4CEDKG)** | IBM |
+| **[Fundamentals of Reinforcement Learning](https://coursera.org/verify/JLU7VTHMHFDU)** | University of Alberta |
+| **[Google Cybersecurity Professional Certificate](https://coursera.org/verify/professional-cert/LLPTNJRY5MPE)** | Google, eight courses |
+| **[Databases and SQL for Data Science](https://coursera.org/verify/L79TREC52WT9)** | IBM, with honors |
+| **[Mathematical Thinking in Computer Science](https://coursera.org/verify/ATR5L6WKWGH4)** | UC San Diego, with honors |
+| **OpenCV Bootcamp** | OpenCV University, 96% |
+| **Diploma in Multilingual Computer Programming** | C-DAC, grade A+ |
+
+Another fifty-odd short courses sit on [LinkedIn](https://www.linkedin.com/in/yash-oza-69b1a3291/). These nine are the ones I would defend in an interview.
 
 <img src="strip.svg" alt="" width="100%">
 
