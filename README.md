@@ -1,13 +1,16 @@
+# Yash Oza, data science and AI
+
 <p align="center"><img src="banner.svg" alt="Yash Oza: I learn things by rebuilding them" width="100%"></p>
 
-I am a final-year data science student at Ahmedabad Institute of Technology, India. When something looks like magic, I build a small version to find out where the trick is.
+I am **Yash Oza**, a final-year data science student at Ahmedabad Institute of Technology, India. When something looks like magic, I build a small version to find out where the trick is.
 
 <p align="center"><a href="https://yash-oza.vercel.app"><img src="flight.gif" alt="Preview of my portfolio: a night flight over India, through a hall of laptops, an ocean, a storm, a palace on a lake and two climbing peaks, until sunrise" width="100%"></a></p>
 
 **[Fly over India at night](https://yash-oza.vercel.app)**: my portfolio is one flight. It covers 35 hackathons and contests since August 2023. Eleven of them ended in an award, a place, a final or a shortlist. In a hurry? The page has a 30-second version.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-One_night_over_India-FF4F93?style=flat-square)](https://yash-oza.vercel.app)
-[![Project pages](https://img.shields.io/badge/Project_pages-PyFolio-F97316?style=flat-square)](https://yash-oza-portfolio.vercel.app)
+[![Projects](https://img.shields.io/badge/Projects-pictures_and_code-F97316?style=flat-square)](https://yash-oza.vercel.app/projects/)
+[![About](https://img.shields.io/badge/About-awards_and_events-0F766E?style=flat-square)](https://yash-oza.vercel.app/about/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash_Oza-0A66C2?style=flat-square)](https://www.linkedin.com/in/yash-oza-69b1a3291/)
 
 ### Trophy shelf
@@ -55,6 +58,14 @@ GDSC WoW Gujarat and null Vadodara at Parul University, Google Cloud Community D
 | **[Agentic-AI-Code-Review-System](https://github.com/YashDhirajOza/Agentic-AI-Code-Review-System)** | Three reviewers for your Python code: a parser, a rulebook and an LLM |
 | **[Agentic-AI-Test-Generation-System](https://github.com/YashDhirajOza/Agentic-AI-Test-Generation-System)** | Agents that draft your unit tests |
 | **[Which LLM fits your PC?](https://github.com/YashDhirajOza/DETECT-WHAT-IS-BES-LLM-TO-RUN-ON-YOUR-PC)** | Measures your hardware before you download 40 GB |
+
+### Things you can open right now
+
+| | |
+|---|---|
+| **[A galaxy of 200,000 stars](https://3d-space-ten.vercel.app)** | Shape it with sliders, then fly to the solar system. Three.js ([code](https://github.com/YashDhirajOza/3d-space)) |
+| **[The solar system](https://yashdhirajoza.github.io/solar-pt2/)** | Click a planet to read about it ([code](https://github.com/YashDhirajOza/solar-pt2)) |
+| **[WeShv](https://yashdhirajoza.github.io/newmap/)** | A map of Ahmedabad that moves spare food to shelters ([code](https://github.com/YashDhirajOza/newmap)) |
 
 ### Built with friends
 
