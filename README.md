@@ -1,6 +1,6 @@
 # Yash Oza, data science and AI
 
-<p align="center"><img src="banner.svg" alt="Yash Oza: I learn things by rebuilding them" width="100%"></p>
+<p align="center"><img src="banner.svg" alt="Yash Oza, painted like the back of an Indian truck: I learn things by rebuilding them. Sab moh maya hai." width="100%"></p>
 
 I am **Yash Oza**, a final-year data science student at Ahmedabad Institute of Technology, India. When something looks like magic, I build a small version to find out where the trick is.
 
@@ -8,14 +8,18 @@ I am **Yash Oza**, a final-year data science student at Ahmedabad Institute of T
 
 **[Fly over India at night](https://yash-oza.vercel.app)**: my portfolio is one flight. It covers 35 hackathons and contests since August 2023. Eleven of them ended in an award, a place, a final or a shortlist. In a hurry? The page has a 30-second version.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-One_night_over_India-FF4F93?style=flat-square)](https://yash-oza.vercel.app)
-[![Projects](https://img.shields.io/badge/Projects-pictures_and_code-F97316?style=flat-square)](https://yash-oza.vercel.app/projects/)
-[![About](https://img.shields.io/badge/About-awards_and_events-0F766E?style=flat-square)](https://yash-oza.vercel.app/about/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash_Oza-0A66C2?style=flat-square)](https://www.linkedin.com/in/yash-oza-69b1a3291/)
+<p align="center">
+<a href="https://yash-oza.vercel.app"><img src="link-portfolio.svg" alt="Portfolio" height="52"></a>
+<a href="https://yash-oza.vercel.app/projects/"><img src="link-projects.svg" alt="Projects" height="52"></a>
+<a href="https://yash-oza.vercel.app/about/"><img src="link-about.svg" alt="About" height="52"></a>
+<a href="https://www.linkedin.com/in/yash-oza-69b1a3291/"><img src="link-linkedin.svg" alt="LinkedIn" height="52"></a>
+</p>
+
+<img src="strip.svg" alt="" width="100%">
 
 ### Trophy shelf
 
-| | |
+| Result | Where |
 |---|---|
 | **Breakthrough Concept Award** | Google Cloud Agentic AI Day 2025, with *Svatantra-Nagari*, an AI digital twin for cities. 700+ teams on site |
 | **Finalist** | Google Lakecity Hackathon 2026, GDG Cloud Udaipur |
@@ -29,9 +33,11 @@ I am **Yash Oza**, a final-year data science student at Ahmedabad Institute of T
 
 Also entered in 2026: Hack Innovate with Adani Enterprises, Odoo x Adani University, GCET Hackathon, Google Solution Challenge, Build for India AI, and the virtual round of Odoo Hackathon.
 
+<img src="strip.svg" alt="" width="100%">
+
 ### Things I organized
 
-| | |
+| What | Details |
 |---|---|
 | **Sangam 2026, head of the fest** | Three days at Ahmedabad Institute of Technology, 2 to 4 April. Six months of planning, sponsors and 13 technical events, with 1,000+ students from across Gujarat |
 | **Internal Smart India Hackathon, 2025 and 2026** | The college round. 54 teams in 2025, 28 sent forward |
@@ -42,9 +48,11 @@ Also entered in 2026: Hack Innovate with Adani Enterprises, Odoo x Adani Univers
 
 GDSC WoW Gujarat and null Vadodara at Parul University, Google Cloud Community Days Udaipur, Google Solution Challenge bootcamp in Chennai, Open Source Weekend, and two Data Science Meetups.
 
+<img src="strip.svg" alt="" width="100%">
+
 ### Things I took apart
 
-| | |
+| I rebuilt | What it is |
 |---|---|
 | **[NeonFlash](https://github.com/YashDhirajOza/NeonFlash)** | Redis, rebuilt in 291 lines of Go |
 | **[Custom_Coding_Language](https://github.com/YashDhirajOza/Custom_Coding_Language)** | A programming language you can learn in one minute |
@@ -52,7 +60,7 @@ GDSC WoW Gujarat and null Vadodara at Parul University, Google Cloud Community D
 
 ### Things I am building
 
-| | |
+| Project | What it does |
 |---|---|
 | **[FIND-THE-AI-](https://github.com/YashDhirajOza/FIND-THE-AI-)** | Spots AI-written text, and admits when it is not sure |
 | **[Agentic-AI-Code-Review-System](https://github.com/YashDhirajOza/Agentic-AI-Code-Review-System)** | Three reviewers for your Python code: a parser, a rulebook and an LLM |
@@ -61,7 +69,7 @@ GDSC WoW Gujarat and null Vadodara at Parul University, Google Cloud Community D
 
 ### Things you can open right now
 
-| | |
+| Open it | What you see |
 |---|---|
 | **[A galaxy of 200,000 stars](https://3d-space-ten.vercel.app)** | Shape it with sliders, then fly to the solar system. Three.js ([code](https://github.com/YashDhirajOza/3d-space)) |
 | **[The solar system](https://yashdhirajoza.github.io/solar-pt2/)** | Click a planet to read about it ([code](https://github.com/YashDhirajOza/solar-pt2)) |
@@ -69,9 +77,11 @@ GDSC WoW Gujarat and null Vadodara at Parul University, Google Cloud Community D
 
 ### Built with friends
 
-| | |
+| Project | What it does |
 |---|---|
 | **[Smart-EMS-](https://github.com/YashDhirajOza/Smart-EMS-)** | UrjaNet, an energy manager for solar, batteries and EV chargers. VidyutAI Hackathon 2025, IIT Gandhinagar |
+
+<img src="strip.svg" alt="" width="100%">
 
 ### Away from the desk
 
@@ -79,12 +89,14 @@ Two basic rock climbing courses: Mount Abu in 2023, then Junagadh.
 
 ### Tools I reach for
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-C9152B?style=for-the-badge&logo=python&logoColor=FFC322)
+![Go](https://img.shields.io/badge/Go-12408F?style=for-the-badge&logo=go&logoColor=FFC322)
+![TypeScript](https://img.shields.io/badge/TypeScript-0C7A4B?style=for-the-badge&logo=typescript&logoColor=FFC322)
+![React](https://img.shields.io/badge/React-E8480C?style=for-the-badge&logo=react&logoColor=FFC322)
+![FastAPI](https://img.shields.io/badge/FastAPI-C9152B?style=for-the-badge&logo=fastapi&logoColor=FFC322)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-12408F?style=for-the-badge&logo=postgresql&logoColor=FFC322)
+![Docker](https://img.shields.io/badge/Docker-0C7A4B?style=for-the-badge&logo=docker&logoColor=FFC322)
 
-<p align="center"><i>Sab moh maya hai.</i></p>
+<p align="center"><img src="bumper.svg" alt="Horn OK please" width="100%"></p>
+
+<p align="center"><i>Sab moh maya hai.</i> Everything is an illusion. The code is real.</p>
