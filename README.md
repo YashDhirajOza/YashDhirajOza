@@ -56,7 +56,7 @@ GDSC WoW Gujarat and null Vadodara at Parul University, Google Cloud Community D
 
 | I rebuilt | What it is | Started |
 |---|---|---|
-| **[NeonFlash](https://github.com/YashDhirajOza/NeonFlash)** | Redis, rebuilt in 291 lines of Go | April 2025 |
+| **[NeonFlash](https://github.com/YashDhirajOza/NeonFlash)** | Redis, rebuilt in Go: RESP, expiry, counters, tested | April 2025 |
 | **[Custom_Coding_Language](https://github.com/YashDhirajOza/Custom_Coding_Language)** | A programming language you can learn in one minute | June 2025 |
 | **[GONC](https://github.com/YashDhirajOza/GONC)** | NetCDF science files, read byte by byte without C | December 2025 |
 
@@ -84,7 +84,7 @@ GDSC WoW Gujarat and null Vadodara at Parul University, Google Cloud Community D
 
 | Project | What it does | Started |
 |---|---|---|
-| **[Smart-EMS-](https://github.com/YashDhirajOza/Smart-EMS-)** | UrjaNet, an energy manager for solar, batteries and EV chargers. VidyutAI Hackathon 2025, IIT Gandhinagar | October 2025 |
+| **[urjanet](https://github.com/YashDhirajOza/urjanet)** | An energy manager for solar, batteries and EV chargers. VidyutAI Hackathon 2025, IIT Gandhinagar. [Live dashboard](https://urjanet.vercel.app) | October 2025 |
 
 <img src="strip.svg" alt="" width="100%">
 
