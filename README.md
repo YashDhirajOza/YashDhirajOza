@@ -67,6 +67,8 @@ GDSC WoW Gujarat and null Vadodara at Parul University, Google Cloud Community D
 | **[Agentic-AI-Test-Generation-System](https://github.com/YashDhirajOza/Agentic-AI-Test-Generation-System)** | Agents that draft your unit tests |
 | **[Which LLM fits your PC?](https://github.com/YashDhirajOza/DETECT-WHAT-IS-BES-LLM-TO-RUN-ON-YOUR-PC)** | Measures your hardware before you download 40 GB |
 | **[GYANSETU](https://github.com/YashDhirajOza/GYANSETU)** | A maths and science tutor in four Indian languages that knows which step you missed |
+| **[aegis-swarm](https://github.com/YashDhirajOza/aegis-swarm)** | 35 drones share out incoming missiles in 3D, in your browser |
+| **[fly-brain](https://github.com/YashDhirajOza/fly-brain)** | 27 neurons from a real fly connectome steer a simulated fly |
 
 ### Things you can open right now
 
