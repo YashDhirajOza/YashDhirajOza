@@ -1,6 +1,18 @@
 <p align="center"><img src="banner.svg" alt="Yash Oza: I learn things by rebuilding them" width="100%"></p>
 
-I am a computer science student from India. When something looks like magic, I build a small version to find out where the trick is.
+I am a final-year data science student at Ahmedabad Institute of Technology, India. When something looks like magic, I build a small version to find out where the trick is.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash_Oza-0A66C2?style=flat-square)](https://www.linkedin.com/in/yash-oza-69b1a3291/)
+
+### Trophy shelf
+
+| | |
+|---|---|
+| **Breakthrough Concept Award** | Google Cloud Agentic AI Day 2025, for an idea on managing city data overload |
+| **Top 105 teams** | GDG on Campus Solution Challenge 2025 |
+| **2nd place** | Indus Hackathon 2025, with *Sarasvani*, software for speech therapy |
+| **6th place** | NASA Space Apps Challenge at Nirma University |
+| **College winner, team lead** | Smart India Hackathon 2023 |
 
 ### Things I took apart
 
