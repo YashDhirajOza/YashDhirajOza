@@ -9,10 +9,19 @@ I am a final-year data science student at Ahmedabad Institute of Technology, Ind
 | | |
 |---|---|
 | **Breakthrough Concept Award** | Google Cloud Agentic AI Day 2025, for an idea on managing city data overload |
+| **Finalist** | SAP Code Unnati Innovation Marathon 2025-26, with a supply chain optimizer |
 | **Top 105 teams** | GDG on Campus Solution Challenge 2025 |
 | **2nd place** | Indus Hackathon 2025, with *Sarasvani*, software for speech therapy |
-| **6th place** | NASA Space Apps Challenge at Nirma University |
+| **4th and 6th place** | NASA Space Apps Challenge, 2024 and 2023 |
 | **College winner, team lead** | Smart India Hackathon 2023 |
+
+### Things I organized
+
+| | |
+|---|---|
+| **Sangam 2026** | Three-day technology and culture fest at Ahmedabad Institute of Technology |
+| **Internal Smart India Hackathon 2026** | The college round, run entirely by students |
+| **Coding War** | Coding contest with 50+ participants, on an online judge we built |
 
 ### Things I took apart
 
@@ -35,7 +44,7 @@ I am a final-year data science student at Ahmedabad Institute of Technology, Ind
 
 | | |
 |---|---|
-| **[Smart-EMS-](https://github.com/YashDhirajOza/Smart-EMS-)** | UrjaNet, an energy manager for solar, batteries and EV chargers |
+| **[Smart-EMS-](https://github.com/YashDhirajOza/Smart-EMS-)** | UrjaNet, an energy manager for solar, batteries and EV chargers. VidyutAI Hackathon 2025, IIT Gandhinagar |
 
 ### Tools I reach for
 
