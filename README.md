@@ -15,8 +15,6 @@ I am **Yash Oza**, a final-year data science student at Ahmedabad Institute of T
 <a href="https://www.linkedin.com/in/yash-oza-69b1a3291/"><img src="link-linkedin.svg" alt="LinkedIn" height="52"></a>
 </p>
 
-> **Reading my repository list?** GitHub sorts it by last push, and in December 2026 I went through every repository and rewrote its README, so that order tells you nothing about what is new. The tables below carry the year each project started. Start there.
-
 <img src="strip.svg" alt="" width="100%">
 
 ### Trophy shelf
