@@ -1,10 +1,6 @@
 # Yash Oza, data science and AI
 
-<p align="center"><img src="banner.svg" alt="Yash Oza, painted like the back of an Indian truck: I learn things by rebuilding them. Sab moh maya hai." width="100%"></p>
-
 I am **Yash Oza**, a final-year data science student at Ahmedabad Institute of Technology, India. When something looks like magic, I build a small version to find out where the trick is.
-
-<p align="center"><a href="https://yash-oza.vercel.app"><img src="flight.gif" alt="Preview of my portfolio: a night flight over India, through a hall of laptops, an ocean, a storm, a palace on a lake and two climbing peaks, until sunrise" width="100%"></a></p>
 
 **[Fly over India at night](https://yash-oza.vercel.app)**: my portfolio is one flight. It covers 35 hackathons and contests since August 2023. Eleven of them ended in an award, a place, a final or a shortlist. In a hurry? The page has a 30-second version.
 
@@ -14,8 +10,6 @@ I am **Yash Oza**, a final-year data science student at Ahmedabad Institute of T
 <a href="https://yash-oza.vercel.app/about/"><img src="link-about.svg" alt="About" height="52"></a>
 <a href="https://www.linkedin.com/in/yash-oza-69b1a3291/"><img src="link-linkedin.svg" alt="LinkedIn" height="52"></a>
 </p>
-
-<img src="strip.svg" alt="" width="100%">
 
 ### Trophy shelf
 
@@ -33,8 +27,6 @@ I am **Yash Oza**, a final-year data science student at Ahmedabad Institute of T
 
 Also entered in 2026: Hack Innovate with Adani Enterprises, Odoo x Adani University, GCET Hackathon, Google Solution Challenge, Build for India AI, and the virtual round of Odoo Hackathon.
 
-<img src="strip.svg" alt="" width="100%">
-
 ### Things I organized
 
 | What | Details |
@@ -47,8 +39,6 @@ Also entered in 2026: Hack Innovate with Adani Enterprises, Odoo x Adani Univers
 ### Rooms I went to for listening
 
 GDSC WoW Gujarat and null Vadodara at Parul University, Google Cloud Community Days Udaipur, Google Solution Challenge bootcamp in Chennai, Open Source Weekend, and two Data Science Meetups.
-
-<img src="strip.svg" alt="" width="100%">
 
 ### Things I took apart
 
@@ -93,8 +83,6 @@ Both were built for live competitions and the code stays private. Ask me and I w
 |---|---|---|
 | **[Smart-EMS-](https://github.com/YashDhirajOza/Smart-EMS-)** | UrjaNet, an energy manager for solar, batteries and EV chargers. VidyutAI Hackathon 2025, IIT Gandhinagar | October 2025 |
 
-<img src="strip.svg" alt="" width="100%">
-
 ### Paper I collected
 
 | Certificate | From |
@@ -111,8 +99,6 @@ Both were built for live competitions and the code stays private. Ask me and I w
 
 Another fifty-odd short courses sit on [LinkedIn](https://www.linkedin.com/in/yash-oza-69b1a3291/). These nine are the ones I would defend in an interview.
 
-<img src="strip.svg" alt="" width="100%">
-
 ### Away from the desk
 
 Two basic rock climbing courses: Mount Abu in 2023, then Junagadh.
@@ -127,6 +113,6 @@ Two basic rock climbing courses: Mount Abu in 2023, then Junagadh.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-12408F?style=for-the-badge&logo=postgresql&logoColor=FFC322)
 ![Docker](https://img.shields.io/badge/Docker-0C7A4B?style=for-the-badge&logo=docker&logoColor=FFC322)
 
-<p align="center"><img src="bumper.svg" alt="Horn OK please" width="100%"></p>
-
 <p align="center"><i>Sab moh maya hai.</i> Everything is an illusion. The code is real.</p>
+
+<p align="center"><a href="https://yash-oza.vercel.app"><img src="flight.gif" alt="Preview of my portfolio: a night flight over India, through a hall of laptops, an ocean, a storm, a palace on a lake and two climbing peaks, until sunrise" width="100%"></a></p>
