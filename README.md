@@ -72,14 +72,14 @@ GDSC WoW Gujarat and null Vadodara at Parul University, Google Cloud Community D
 | **[Agentic-AI-Test-Generation-System](https://github.com/YashDhirajOza/Agentic-AI-Test-Generation-System)** | Agents that draft your unit tests | July 2025 |
 | **[Agentic-AI-Code-Review-System](https://github.com/YashDhirajOza/Agentic-AI-Code-Review-System)** | Three reviewers for your Python code: a parser, a rulebook and an LLM | July 2025 |
 
-### Work I can describe but not show
+### Closed source
 
 | Project | What it is | Started |
 |---|---|---|
 | **Project Chitragupta** | A statewide video platform for the Gujarat Police Innovation Challenge 2026, run by the State Crime Record Bureau: federate 80,000+ CCTV cameras across Gujarat without centralising the video. A Go service holds exactly one upstream connection per camera and fans it out to the video wall, the analytics workers and HLS. A Python engine reads H.264 NAL units straight through ffmpeg instead of `cv2.VideoCapture`. A React dashboard puts a 4x4 WebRTC wall on a GIS map and asks for 640x360 substreams until you double-click a tile. PostGIS, Redis and Kafka behind it. | August 2026 |
 | **[Svatantra-Nagari](https://yash-oza.vercel.app/projects/svatantra-nagari/)** | A digital twin of a city where three AI agents, for air, for a bridge and for traffic, post to one shared alert list. A jam dirties the air, the air corrodes the bridge, the closed bridge makes the next jam worse. Linear regression and PuLP for the energy mix, z-scores for the bridge, a traffic model with a fallback. Python, Flask, Socket.IO, scikit-learn and Three.js. | 2025 |
 
-The code for both stays private. Svatantra-Nagari has a [write-up with screenshots](https://yash-oza.vercel.app/projects/svatantra-nagari/); its sensor data is simulated and no real city feed is connected.
+Both were built for live competitions and the code stays private. Ask me and I will walk you through either one. Svatantra-Nagari has a [write-up with screenshots](https://yash-oza.vercel.app/projects/svatantra-nagari/); its sensor data is simulated and no real city feed is connected.
 
 ### Things you can open right now
 
