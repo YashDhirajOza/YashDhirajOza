@@ -16,7 +16,7 @@ Final-year B.E. Computer Science (Data Science) at Ahmedabad Institute of Techno
 | **Intern, AI automation** — IBM SkillsBuild programme, run with AICTE and BharatCares | June to July 2026 | Six weeks. A training-and-project programme under IBM's SkillsBuild banner, not employment at IBM |
 | **Intern, artificial intelligence** — IBM SkillsBuild programme, run with CSRBOX | July to August 2024 | Three weeks. Earned the IBM Artificial Intelligence Fundamentals badge |
 | **Technical lead** — Google Developer Club, AIT | 2023 to 2025 | A club of 1,000 members. Ran Coding War, a contest on an online judge we built |
-| **Head of the fest** — Sangam 2026 | April 2026 | Six months of planning, sponsors and 13 technical events. 1,000+ students from across Gujarat |
+| **Head of the fest** — Sangam 2026 | April 2026 | Six months of planning and 13 technical events for 1,000+ students from across Gujarat. Raised **₹3 lakh+ in sponsorship**, and built the fest's [website and registration system](https://sangam-ait.web.app/) myself |
 | **Lead organizer** — internal Smart India Hackathon | 2025 and 2026 | The college round: 54 teams in 2025, 28 sent forward. Also judged project rounds |
 | **Google Student Ambassador** | From September 2025 | Selected to run Google developer programmes on campus |
 
@@ -47,8 +47,9 @@ Those eleven come from 35 entries since August 2023. The other twenty-four taugh
 
 | Open it | What it is | Code |
 |---|---|---|
-| **[UrjaNet](https://urjanet.vercel.app)** | Energy manager for solar, batteries and EV chargers, with [Nikunj Bhatt](https://github.com/Nikunj2608) and [Abhi Raval](https://github.com/abhi-raval-1910). One `docker compose up` starts the MQTT broker, InfluxDB, Postgres, three services, a device simulator and the dashboard; a 10-check smoke test covers that wiring end to end. VidyutAI Hackathon 2025, IIT Gandhinagar | [urjanet](https://github.com/YashDhirajOza/urjanet) |
+| **[UrjaNet](https://urjanet.vercel.app)** | Energy manager for solar, batteries and EV chargers, with [Nikunj Bhatt](https://github.com/Nikunj2608) and [Abhi Raval](https://github.com/abhi-raval-1910). **I trained the reinforcement learning model** that schedules the battery and the chargers. One `docker compose up` starts the MQTT broker, InfluxDB, Postgres, three services, a device simulator and the dashboard; a 10-check smoke test covers that wiring end to end. VidyutAI Hackathon 2025, IIT Gandhinagar | [urjanet](https://github.com/YashDhirajOza/urjanet) |
 | **[GitHub issue classifier](https://github-issue-classifier-seven.vercel.app)** | Sorts issues by priority, with the real model behind the page. Models chosen on macro F1, not accuracy, because the classes are unbalanced; weighting them took HIGH recall from 55% to 73% on the test split | [github-issue-classifier](https://github.com/YashDhirajOza/github-issue-classifier) |
+| **[Sangam 2026](https://sangam-ait.web.app/)** | The site I built for my college fest, and the one thing here that real users hit: registrations for 13 events, 1,000+ students. React, Firebase Firestore and Auth, Framer Motion | — |
 | **[A galaxy of 200,000 stars](https://3d-space-ten.vercel.app)** and **[WeShv](https://yashdhirajoza.github.io/newmap/)** | Early Three.js work from 2024: shape a galaxy with sliders, and map surplus food to shelters in Ahmedabad | [3d-space](https://github.com/YashDhirajOza/3d-space), [newmap](https://github.com/YashDhirajOza/newmap) |
 
 ### Things I am building
@@ -74,9 +75,9 @@ Want to read code rather than READMEs? Start with [`store.go` and `commands.go`]
 
 ### Closed source, built for live competitions
 
-**Svatantra-Nagari** — a digital twin of a city where three AI agents, for air, for a bridge and for traffic, post to one shared alert list. A jam dirties the air, the air corrodes the bridge, the closed bridge makes the next jam worse. Linear regression and PuLP for the energy mix, z-scores for the bridge, a traffic model with a fallback. Python, Flask, Socket.IO, scikit-learn, Three.js. [Write-up with screenshots](https://yash-oza.vercel.app/projects/svatantra-nagari/); the sensor data is simulated and no real city feed is connected.
+**Svatantra-Nagari** — built end to end by me. A digital twin of a city where three AI agents, for air, for a bridge and for traffic, post to one shared alert list. A jam dirties the air, the air corrodes the bridge, the closed bridge makes the next jam worse. Linear regression and PuLP for the energy mix, z-scores for the bridge, a traffic model with a fallback. Python, Flask, Socket.IO, scikit-learn, Three.js. [Write-up with screenshots](https://yash-oza.vercel.app/projects/svatantra-nagari/); the sensor data is simulated and no real city feed is connected.
 
-**Project Chitragupta** — my entry for the Gujarat Police Innovation Challenge 2026, run by the State Crime Record Bureau. It is designed to federate the state's 80,000+ CCTV cameras without centralising the video. That number is the brief's scale, not a deployment: I have run it against a handful of simulated streams, not a state. The design:
+**Project Chitragupta** — my team's entry for the Gujarat Police Innovation Challenge 2026, run by the State Crime Record Bureau, with Man Gajjar, Devarsh Panchal and Rudra Suthar. I wrote nearly all of the system. It is designed to federate the state's 80,000+ CCTV cameras without centralising the video. That number is the brief's scale, not a deployment: I have run it against a handful of simulated streams, not a state. The design:
 
 - A Go service holds exactly one upstream connection per camera and fans it out to the video wall, the analytics workers and HLS
 - A Python engine reads H.264 NAL units straight through ffmpeg instead of `cv2.VideoCapture`
